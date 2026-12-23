@@ -205,7 +205,7 @@ function SiteFooter() {
     <footer className="site-footer">
       <div className="sf-row">
         <span><Label mark={false}>© {new Date().getFullYear()} Allison Taub</Label></span>
-        <span><Label mark={false}>Hand-built · Last revision 05.2026</Label></span>
+        <span><Label mark={false}>Hand-built · Last revision 12.2026</Label></span>
         <span><Label mark={false}>END OF DOCUMENT</Label></span>
       </div>
       <div className="sf-bar" />

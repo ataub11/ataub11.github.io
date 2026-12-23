@@ -3,12 +3,12 @@
 window.SITE_DATA = {
   identity: {
     name: 'Allison Taub',
-    title: 'Vehicle Integration Engineer · Mechanical + CS',
+    title: 'Hardware Test Engineer · Mechanical + CS',
     location: 'Mountain View, CA',
     coords: '37.4°N 122.1°W',
     education: 'Duke University · B.S.E Mechanical Engineering · B.A Computer Science · Cert. Robotics & Automation',
-    currentRole: 'Vehicle Integration Engineer @ Woven by Toyota',
-    statement: "Hi, I'm Allison — a mechanical engineer and computer scientist working at the intersection of hardware, embedded systems, and machine learning. I currently integrate and validate vehicle subsystems at Woven by Toyota; outside of work I build robots that walk, paint, and fly.",
+    currentRole: 'Hardware Test Engineer @ Nimble Robotics',
+    statement: "Hi, I'm Allison — a mechanical engineer and computer scientist working at the intersection of hardware, embedded systems, and machine learning. I currently test robots at Nimble Robotics: life testing, failure analysis, and the measurement tools behind both. Outside of work I build robots that walk, paint, and fly.",
     email: 'ataub17@gmail.com',
     phone: '(516) 551-2908',
     linkedin: 'https://www.linkedin.com/in/allison-taub-duke',
@@ -25,9 +25,9 @@ window.SITE_DATA = {
       year: 'Feb 2026 — May 2026',
       role: 'Team ANT · AI for Industry Challenge',
       org: 'Mountain View, CA',
-      summary: 'A UR5e robot that finds, hovers above, and inserts cables into randomly-posed task boards using a learned vision pipeline and force-feedback spiral search.',
+      summary: 'A simulated UR5e robot that finds, hovers above, and inserts cables into randomly-posed task boards using a learned vision pipeline and force-feedback spiral search.',
       body: [
-        "Built a perception-driven cable insertion policy for a UR5e arm. The robot has to find a randomly-posed task board, identify the correct port, and insert an SFP or SC plug without breaking anything — all from camera input.",
+        "Built a perception-driven cable insertion policy for a UR5e arm in Gazebo simulation. The robot has to find a randomly-posed task board, identify the correct port, and insert an SFP or SC plug without breaking anything — all from camera input.",
         "The camera prepass localizes the task board via LED anchoring and SFP cage detection, then backprojects detections to 3D hover positions using the camera intrinsics. From the hover, the arm descends and runs a force-feedback spiral search to find the port lip before committing to insertion. Retry logic and Z-correction handle elevated ports.",
         "I replaced an early hand-tuned HSV detector with an end-to-end ML pipeline: a YOLO-class SFP cage detector trained to mAP50=0.995, integrated into the ROS2 vision graph. Detection confidence (≥0.45) gates the hover distance — no explicit depth check needed.",
       ],
@@ -58,7 +58,7 @@ window.SITE_DATA = {
       stats: [
         { k: '3yr', l: 'on the team' },
         { k: 'SG', l: 'semifinal site' },
-        { k: 'IP-69', l: 'wet-flight rated' },
+        { k: '3', l: 'waterproofing methods' },
       ],
       tags: ['Drones', 'Parrot Anafi', 'Field Engineering', 'Waterproofing', 'XPRIZE'],
       slotId: 'feat-rainforest',
@@ -237,7 +237,8 @@ window.SITE_DATA = {
 
   // Timeline (newest first).
   timeline: [
-    { range: 'Aug 2025 — Present',   org: 'Woven by Toyota · Sunnyvale, CA',  role: 'Vehicle Integration Engineer · validating embedded SW and ECU integration across CAN/UDP/Serial; owning new vehicle subsystems from prototype through validation; engineered a custom multi-computer thermal management system improving airflow by 50%.' },
+    { range: 'Oct 2026 — Present',   org: 'Nimble Robotics · South San Francisco, CA',  role: 'Hardware Test Engineer · accelerated life testing and failure analysis on robot mechanisms; built a camera-based system that measures component wear and alignment every cycle; reliability test plans and DFMEA/PFMEA.' },
+    { range: 'Aug 2025 — Oct 2026',  org: 'Woven by Toyota · Sunnyvale, CA',  role: 'Vehicle Integration Engineer · validated embedded SW and ECU integration across CAN/UDP/Serial; owned new vehicle subsystems from prototype through validation; characterized and validated cooling for a multi-computer compute stack.' },
     { range: 'Aug 2024 — Aug 2025',  org: 'The Aerospace Corporation · Chantilly, VA',  role: 'Vehicle Modeling & Simulation Software Engineer · built distributed Java simulations of in-orbit vehicle dynamics; mentored summer 2025 interns.' },
     { range: 'Aug 2020 — May 2024',  org: 'Duke University',                  role: 'B.S.E Mechanical Engineering · B.A Computer Science · Cert. Robotics & Automation' },
     { range: 'May 2023 — Aug 2023',  org: 'General Motors · Warren, MI',      role: 'Engineering Design Intern · Advanced Vehicle Design Electrical' },
@@ -248,6 +249,7 @@ window.SITE_DATA = {
   ],
 
   skills: {
+    'Test & Reliability': ['Life Testing','Failure Analysis','DFMEA / PFMEA','Test Plans','GD&T'],
     'Languages': ['Python','C','C++','Java','MATLAB / Simulink','SQL','Bash','LabVIEW'],
     'Frameworks & Protocols': ['ROS2','PyTorch','YOLO','CAN','UDP','Serial Communication','Linux','Microsoft Suite'],
     'CAD & Simulation': ['SolidWorks','Siemens NX','Autodesk Suite','PTC Creo','OnShape','Ansys Suite'],

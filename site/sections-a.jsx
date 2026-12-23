@@ -30,7 +30,7 @@ function SiteHeader() {
         <a href="#contact">Contact</a>
       </nav>
       <div className="sh-right">
-        <span className="sh-status"><span className="sh-dot" /> Currently @ Woven by Toyota</span>
+        <span className="sh-status"><span className="sh-dot" /> Currently @ Nimble Robotics</span>
         <span className="sh-time">{t}</span>
       </div>
     </header>
@@ -82,7 +82,7 @@ function Hero() {
                 <em> embedded systems</em>, and <em>machine learning</em>.
               </p>
               <p className="hero-sub">
-                Vehicle Integration Engineer at Woven by Toyota. Previously: simulation software at
+                Hardware Test Engineer at Nimble Robotics. Previously: vehicle integration at Woven by Toyota, simulation software at
                 The Aerospace Corporation, advanced vehicle design at GM, R&amp;D at iRobot, and a three-year
                 run with Duke's XPRIZE rainforest drone team.
               </p>
@@ -113,7 +113,7 @@ function Hero() {
           <SpecimenTag no="01" label="Mountain View, CA · 37.4°N 122.1°W" />
           <SpecimenTag no="02" label="B.S.E + B.A · Duke '24" />
           <SpecimenTag no="03" label="Robotics & Automation Cert." />
-          <SpecimenTag no="04" label="Vehicle Integration · Woven by Toyota" />
+          <SpecimenTag no="04" label="Hardware Test · Nimble Robotics" />
         </div>
       </div>
 
@@ -138,10 +138,10 @@ function About() {
           </p>
           <p className="about-body">
             My expertise spans engineering design and system integration — mechanical engineering,
-            embedded software, and computer vision. Recent highlights: validating ECU integration
+            embedded software, and computer vision. Recent highlights: life testing and failure analysis on robots at Nimble Robotics, ECU integration
             across CAN/UDP/Serial networks at Woven by Toyota, distributed Java simulations of
             in-orbit vehicle dynamics at The Aerospace Corporation, a perception-driven cable insertion
-            policy for a UR5e arm (mAP50 = 0.995), a three-year drone-swarm program for XPRIZE
+            policy for a simulated UR5e arm (mAP50 = 0.995), a three-year drone-swarm program for XPRIZE
             Rainforest, and Bot Ross — a robot that creates paintings with the inaccuracies of a
             human hand.
           </p>
@@ -153,7 +153,7 @@ function About() {
               <div><dt>Discipline</dt><dd>ME × CS × Robotics</dd></div>
               <div><dt>Education</dt><dd>Duke University, '24</dd></div>
               <div><dt>Based</dt><dd>Mountain View, CA</dd></div>
-              <div><dt>Currently</dt><dd>Woven by Toyota</dd></div>
+              <div><dt>Currently</dt><dd>Nimble Robotics</dd></div>
               <div><dt>Stack</dt><dd>ROS2 · Python · C/C++ · CAN</dd></div>
               <div><dt>CAD</dt><dd>SolidWorks · Siemens NX</dd></div>
             </dl>

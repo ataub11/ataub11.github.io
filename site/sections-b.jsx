@@ -136,7 +136,7 @@ function Skills() {
   const groups = window.SITE_DATA.skills;
   return (
     <section className="section skills" data-screen-label="06 Skills">
-      <SectionHeader idx="05" title="Toolbox" meta="Languages · frameworks · CAD · fab" anchor="skills" />
+      <SectionHeader idx="05" title="Toolbox" meta="Test · languages · frameworks · CAD · fab" anchor="skills" />
       <div className="skills-grid">
         {Object.entries(groups).map(([name, list]) => (
           <div key={name} className="skill-group">
